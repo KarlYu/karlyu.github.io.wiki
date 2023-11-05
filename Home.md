@@ -1,1 +1,1 @@
-Welcome to the karlyu.github.io wiki!
+Welcome to the policies wiki!
