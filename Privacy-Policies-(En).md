@@ -1,8 +1,8 @@
-### [Chinese Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policy)
+### [Chinese Version](https://github.com/KarlYu/karlyu.github.io/wiki/Privacy-Policy)
 _Effective Date：Nov,11,2021_
 # Introduction
-This Privacy Policy (the “Policy”) describes how SaiWen Studio and its affiliates. (also referred to as “SaiWen,” “Company,” “we,” “us,” or “our”), collects, stores, uses and protects your information when you use our any mobile applications that hyperlink to this Policy and are available for download in the Google Play Store, Apple App Store or any other third party app store, or are pre-installed on third party devices (the “Apps”), or any other websites, pages, features, or content owned or operated by SaiWen (collectively, including the Site and Apps, the “Services”).
-This Privacy Policy is part of, and is governed by, the terms and conditions set forth in our Terms of Service located at https://github.com/7SaiWen/policies/wiki/Terms-of-Service. Please read the Terms of Service carefully before you use our Services.
+This Privacy Policy (the “Policy”) describes how MgineGames and its affiliates. (also referred to as “MgineGames,” “Company,” “we,” “us,” or “our”), collects, stores, uses and protects your information when you use our any mobile applications that hyperlink to this Policy and are available for download in the Google Play Store, Apple App Store or any other third party app store, or are pre-installed on third party devices (the “Apps”), or any other websites, pages, features, or content owned or operated by MgineGames (collectively, including the Site and Apps, the “Services”).
+This Privacy Policy is part of, and is governed by, the terms and conditions set forth in our Terms of Service located at https://github.com/KarlYu/karlyu.github.io/wiki/Terms-of-Service. Please read the Terms of Service carefully before you use our Services.
 
 # Acceptance of this Policy
 By accessing, visiting or using our Services, you warrant and represent that you have read, understood and agreed to this Policy and our Terms of Service.  If you disagree with anything in this Policy, you must not use or access the Services.
@@ -89,7 +89,7 @@ We will try to limit the storage of your personal information to the time necess
 This section only applies to users of our Services that are located in the European Economic Area, United Kingdom and/or Switzerland (collectively, the ”Designated Countries”) at the time of data collection. We may ask you to identify which country you are located in when you use some of the Services, or we may rely on your IP address to identify which country you are located in.
 Where we rely on your IP address, we cannot apply the terms of this section to any user that masks or otherwise obfuscates their location information so as not to appear located in the Designated Countries. If any terms in this section conflict with other terms contained in this Policy, the terms in this section shall apply to users in the Designated Countries.
 ## A. Our Relationship to You
-SaiWen Studio and its affilates are data controllers with regard to any personal information collected from users of its Services. A “user” is an individual providing personal information to us via our Services, such as by creating an account with our Apps, signing up for our newsletter(s), or otherwise accessing or using our Services. A “data controller” is an entity that determines the purposes for which and the manner in which any personal information is processed. Any third parties that act as our service providers are “data processors” that handle your personal information in accordance with our instructions.
+MgineGames and its affilates are data controllers with regard to any personal information collected from users of its Services. A “user” is an individual providing personal information to us via our Services, such as by creating an account with our Apps, signing up for our newsletter(s), or otherwise accessing or using our Services. A “data controller” is an entity that determines the purposes for which and the manner in which any personal information is processed. Any third parties that act as our service providers are “data processors” that handle your personal information in accordance with our instructions.
 ## B. Legal bases for processing Personal Information
 We describe our legal bases for processing in Section 4 (“How We Use the Information We Collect”) and Section 5 (“How We Share Your Information With Third Parties”) under headings entitled “Designated Countries.” The legal bases on which we rely on to process your personal information include: your consent to the processing; satisfaction of our legal obligations; necessity to protect your vital interests; necessity to carry out our obligations arising from any contracts we entered with you or to take steps at your request prior to entering into a contract with you; necessity to process in the public interest; or for our legitimate interests as described in those sections.
 ## C. Marketing Activities
@@ -131,4 +131,4 @@ How to find our contact information:
 * Tap the app to open the detailed page;
 * Scroll down to review the contact information listed.
 
-### [Chinese Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policy)
+### [Chinese Version](https://github.com/KarlYu/karlyu.github.io/wiki/Privacy-Policy)

@@ -1,11 +1,11 @@
 _Effective Date：Nov,11,2021_
 # Introduction
-Welcome to SaiWen Studio.’s official website where you can find policies and terms governing your use of products and services provided by SaiWen Studio., its subsidiaries and affiliates (collectively as “Company,” “we,” “us” and “our”).
+Welcome to MgineGames.’s official website where you can find policies and terms governing your use of products and services provided by MgineGames., its subsidiaries and affiliates (collectively as “Company,” “we,” “us” and “our”).
 These Terms of Service (“ToS”) constitute a legal agreement between the user of our products and services (“user” or “you”) and the Company.  It applies when a user accesses the associated mobile application available for download in the Google Play Store and other third party app stores, or pre-installed on third party devices (the “App”), and/or the services provided through the Site and the App. In these ToS, the term “Service” means and includes the Site, the App and these services, individually or collectively.
 We prepared these ToS to help explain the terms that apply to your use of the Service.
 
 # Privacy Policy
-Our Privacy Policy, located at https://github.com/7SaiWen/policies/wiki/Privacy-Policies-(En), is part of and is governed by these ToS. By agreeing to these ToS, you agree to be bound by the terms of the Privacy Policy and agree that we may use information collected from you in accordance with its terms.
+Our Privacy Policy, located at https://github.com/KarlYu/karlyu.github.io/wiki/Privacy-Policies-(En), is part of and is governed by these ToS. By agreeing to these ToS, you agree to be bound by the terms of the Privacy Policy and agree that we may use information collected from you in accordance with its terms.
 
 # Notice Regarding Dispute Resolution
 These ToS contain provisions that govern how claims you and we may have against each other are resolved, including an agreement and obligation to arbitrate disputes, which, subject to limited exceptions, will require you to submit claims you have against us to binding arbitration, unless you opt-out of arbitration as described below.  If you do not opt-out of arbitration, you will only be permitted to pursue claims and seek relief (including monetary, injunctive, and declaratory relief) against us on an individual basis, not as part of any class or representative action or proceeding.
@@ -82,7 +82,7 @@ WITHOUT LIMITING ANY OTHER PROVISION OF THESE TERMS OF SERVICE, WE RESERVE THE R
 
 # Service Provided by Third Party
 * Google Play and Apple App Store:
-These ToS are between you and SaiWen Studio. and not with the Google Play Store or Apple App Store（collectively referred as” Third Party App Store”）. You agree to comply with, and your license to use the Service is conditioned upon, your compliance with, the applicable Third Party App Store terms and conditions. To the extent that other terms and conditions of the Google Play Store are less restrictive than, or otherwise conflict with, these ToS, the more restrictive term will apply.
+These ToS are between you and MgineGames. and not with the Google Play Store or Apple App Store（collectively referred as” Third Party App Store”）. You agree to comply with, and your license to use the Service is conditioned upon, your compliance with, the applicable Third Party App Store terms and conditions. To the extent that other terms and conditions of the Google Play Store are less restrictive than, or otherwise conflict with, these ToS, the more restrictive term will apply.
 * In-App Purchase Terms:
 We may offer certain enhanced features of the Services which you can purchase as a monthly, yearly or lifetime subscription. You can review a description of our enhanced features when you want to make a subscription. You acknowledge and agree that all billing and transaction processes are processed by Apple App Store/Google Play .So all payments would also be governed by the Apple App Store and Google Play’s terms and conditions. If you have any payment related issues with In-App Purchases, you can either contact us or contact Google Play or Apple App Store directly.
 If you are under the age of 18 or other age of legal majority in accordance with the applicable regulation in the country of your nationality, then you must acquire permission from your parents’ or other guardians in order to make the purchase. By completing the purchase, you are informing us that you have gain all legally necessary permission to allow you to proceed your purchase
